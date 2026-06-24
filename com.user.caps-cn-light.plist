@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.caps-cn-light</string>
+    <key>ProgramArguments</key>
+    <array>
+        <!-- install.sh 会用实际路径替换这行 -->
+        <string>PLACEHOLDER</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>PLACEHOLDER_LOG</string>
+    <key>StandardErrorPath</key>
+    <string>PLACEHOLDER_LOG</string>
+</dict>
+</plist>
